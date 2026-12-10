@@ -26,6 +26,10 @@ With `initialStatus="covered"`, the page starts in `covered` and leaves on its o
 The curtain leaves when both are done:
 
 - `hold`: the milliseconds since the curtain became `covered`.
-- `until`: the promise it returns, called with an `AbortSignal`.
+- `until`: the promise it returns, called with an `AbortSignal`, in the first cycle only.
 
 `isReady` turns `true` as soon as `until` settles, resolved or rejected, even while `hold` is still running. The signal aborts when `cover()` is called again or `Interlude` unmounts.
+
+## First cycle
+
+The first cycle lasts until the curtain is `idle` for the first time. [useInterludeOnce](./use-interlude-once.md) follows it and then stays as it ended; [useInterlude](./use-interlude.md) follows every cycle.

@@ -1,11 +1,14 @@
 import type { InterludeStatus } from "./interlude.js";
 
-export type InterludeState = {
+export type InterludeSnapshot = {
   status: InterludeStatus;
-  target: "covered" | "idle";
   ready: boolean;
-  pending: boolean;
   cycle: number;
+};
+
+export type InterludeState = InterludeSnapshot & {
+  target: "covered" | "idle";
+  once: InterludeSnapshot;
 };
 
 export type InterludeAction =

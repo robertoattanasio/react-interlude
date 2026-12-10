@@ -30,11 +30,11 @@ The guides cover the provider, its hook, and the props your curtain component re
 
 - [Interlude](./docs/interlude.md)
 - [Curtain](./docs/curtain.md): the component you write
-- [useInterlude](./docs/use-interlude.md)
+- [useInterlude](./docs/use-interlude.md): the curtain, in every cycle
+- [useInterludeOnce](./docs/use-interlude-once.md): the same, for the first cycle only
 - [Lifecycle](./docs/lifecycle.md): statuses, and how the curtain moves between them
-- [Meta](./docs/meta.md): typed data for the curtain and the page
 
-Upgrading from 0.x: see the migration table in [CHANGELOG.md](./CHANGELOG.md).
+Upgrading from 1.x: see the migration table in [CHANGELOG.md](./CHANGELOG.md).
 
 ## Scripts
 

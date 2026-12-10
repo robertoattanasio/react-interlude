@@ -11,6 +11,7 @@ export const useInterludeRelease = (
   { hold = 0, until }: InterludeTiming,
 ) => {
   const heldUntil = useRef(0);
+  const isSettled = useRef(false);
 
   const startHold = useEffectEvent(() => {
     heldUntil.current = Date.now() + hold;
@@ -20,13 +21,18 @@ export const useInterludeRelease = (
     await Promise.resolve();
     if (signal.aborted) return;
 
-    try {
-      await until?.(signal);
-    } catch (error) {
-      if (!signal.aborted) window.reportError(error);
+    if (!isSettled.current) {
+      try {
+        await until?.(signal);
+      } catch (error) {
+        if (!signal.aborted) window.reportError(error);
+      }
     }
 
-    if (!signal.aborted) dispatch({ type: "ready" });
+    if (signal.aborted) return;
+
+    isSettled.current = true;
+    dispatch({ type: "ready" });
   });
 
   useEffect(() => {

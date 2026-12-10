@@ -3,10 +3,9 @@
 The component you write and pass to `Interlude` as `curtain`. It receives the current status and tells `Interlude` when its animation is over.
 
 ```ts
-type InterludeCurtainProps<TMeta> = {
+type InterludeCurtainProps = {
   interlude: {
     status: InterludeStatus;
-    meta: TMeta;
     done: (event?: SyntheticEvent) => void;
   };
 };
@@ -15,7 +14,6 @@ type InterludeCurtainProps<TMeta> = {
 | Field    |                                                                    |
 | -------- | ------------------------------------------------------------------ |
 | `status` | `"entering"`, `"covered"`, `"leaving"`, or `"idle"` with `persist` |
-| `meta`   | the `meta` passed to `Interlude`                                   |
 | `done`   | call it when the `entering` or `leaving` animation ends            |
 
 ## Behavior
