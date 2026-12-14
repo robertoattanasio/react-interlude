@@ -4,7 +4,7 @@
 
 Package: [npmjs.com/package/react-interlude](https://www.npmjs.com/package/react-interlude)
 
-Documentation: [react-interlude.robertoattanasio.com](https://react-interlude.robertoattanasio.com)
+Documentation: [dev.robertoattanasio.com/en/react-interlude](https://dev.robertoattanasio.com/en/react-interlude)
 
 ## Installation
 
@@ -13,6 +13,8 @@ npm install react-interlude
 ```
 
 React 19.2 and React DOM 19.2 are required as peer dependencies.
+
+## Usage
 
 Wrap your app in `Interlude` and pass it a curtain component. In this example, the curtain stays up for at least 800 ms and waits for the page's fonts to load before leaving:
 
@@ -24,12 +26,12 @@ import { Interlude } from "react-interlude";
 </Interlude>;
 ```
 
+`Curtain` is a component you write: it receives the current status and calls `done` when its animation ends. See [Curtain](./docs/curtain.md).
+
 ## API
 
-The guides cover the provider, its hook, and the props your curtain component receives:
-
-- [Interlude](./docs/interlude.md)
-- [Curtain](./docs/curtain.md): the component you write
+- [Interlude](./docs/interlude.md): the provider, its props and when the curtain leaves
+- [Curtain](./docs/curtain.md): the component you write, and the props it receives
 - [useInterlude](./docs/use-interlude.md): the curtain, in every cycle
 - [useInterludeOnce](./docs/use-interlude-once.md): the same, for the first cycle only
 - [Lifecycle](./docs/lifecycle.md): statuses, and how the curtain moves between them
