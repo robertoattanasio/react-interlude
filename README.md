@@ -1,4 +1,4 @@
-# react-interlude
+# React Interlude
 
 `react-interlude` helps you coordinate a loading screen in React. It manages when a curtain covers the page and when it can leave, waiting for any data you specify and for a minimum display time. You provide the curtain component and its animation.
 

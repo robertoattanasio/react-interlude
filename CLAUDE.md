@@ -17,15 +17,15 @@ src/
   components/interlude.tsx        the provider
   constants/interlude.ts          the two contexts, the reduced motion query
   hooks/
-    use_interlude.ts              the public hook, every cycle
-    use_interlude_once.ts         the public hook, first cycle only
-    use_interlude_timeline.ts     state, cover, uncover, done
-    use_interlude_release.ts      hold and until, then leave
-    use_interlude_waiter.ts       the promises of cover and uncover
-  reducer/interlude_reducer.ts    the state machine
+    use-interlude.ts              the public hook, every cycle
+    use-interlude-once.ts         the public hook, first cycle only
+    use-interlude-timeline.ts     state, cover, uncover, done
+    use-interlude-release.ts      hold and until, then leave
+    use-interlude-waiter.ts       the promises of cover and uncover
+  reducer/interlude-reducer.ts    the state machine
   types/
     interlude.ts                  public types
-    interlude_reducer.ts          state and actions
+    interlude-reducer.ts          state and actions
 ```
 
 ## State
