@@ -1,6 +1,6 @@
 {
   "name": "react-interlude",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "The loading screen engine for React. React Interlude coordinates the curtain and page through each state. You create the screen and its motion.",
   "keywords": [
     "react",

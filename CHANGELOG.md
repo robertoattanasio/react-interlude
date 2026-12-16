@@ -1,5 +1,10 @@
 # react-interlude
 
+## 2.0.2
+### Patch Changes
+
+- 5e7e6f7: The source files are reorganised: `index.ts` sits at the package root and `src` is flat, one file per role (`interlude.tsx`, `interlude.hook.ts`, `interlude.reducer.ts`). Nothing changes in the API or in how it is imported.
+
 ## 2.0.1
 ### Patch Changes
 
