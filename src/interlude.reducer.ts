@@ -1,5 +1,4 @@
-import type { InterludeInitial } from "../types/interlude.js";
-import type { InterludeAction, InterludeSnapshot, InterludeState } from "../types/interlude-reducer.js";
+import type { InterludeAction, InterludeInitial, InterludeSnapshot, InterludeState } from "./interlude.type.js";
 
 export const interludeStateFor = (initialStatus: InterludeInitial): InterludeState => {
   const snapshot: InterludeSnapshot = {

@@ -26,6 +26,7 @@
   "types": "./dist/index.d.ts",
   "files": [
     "dist",
+    "index.ts",
     "src",
     "docs",
     "CHANGELOG.md"

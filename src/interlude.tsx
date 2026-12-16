@@ -2,9 +2,9 @@
 
 import { useMemo } from "react";
 
-import { INTERLUDE_CONTEXT, INTERLUDE_ONCE_CONTEXT } from "../constants/interlude.js";
-import { useInterludeTimeline } from "../hooks/use-interlude-timeline.js";
-import type { InterludeProps } from "../types/interlude.js";
+import { INTERLUDE_CONTEXT, INTERLUDE_ONCE_CONTEXT } from "./interlude.constant.js";
+import { useInterludeTimeline } from "./interlude.hook.js";
+import type { InterludeProps } from "./interlude.type.js";
 
 export const Interlude = ({
   children,

@@ -1,6 +1,6 @@
 import { createContext } from "react";
 
-import type { InterludeTimeline } from "../types/interlude.js";
+import type { InterludeTimeline } from "./interlude.type.js";
 
 export const INTERLUDE_CONTEXT = createContext<InterludeTimeline | null>(null);
 

@@ -12,20 +12,14 @@ Read the relevant doc before changing the package. When a prop, a status or a tr
 ## Structure
 
 ```
+index.ts                  the only barrel
 src/
-  index.ts                        the only barrel
-  components/interlude.tsx        the provider
-  constants/interlude.ts          the two contexts, the reduced motion query
-  hooks/
-    use-interlude.ts              the public hook, every cycle
-    use-interlude-once.ts         the public hook, first cycle only
-    use-interlude-timeline.ts     state, cover, uncover, done
-    use-interlude-release.ts      hold and until, then leave
-    use-interlude-waiter.ts       the promises of cover and uncover
-  reducer/interlude-reducer.ts    the state machine
-  types/
-    interlude.ts                  public types
-    interlude-reducer.ts          state and actions
+  interlude.tsx           the provider
+  interlude.hook.ts       useInterlude and useInterludeOnce, public; the timeline, the release and the waiter, internal
+  interlude.reducer.ts    the state machine
+  interlude.helper.ts     the reduced motion check, the abortable wait
+  interlude.constant.ts   the two contexts, the reduced motion query
+  interlude.type.ts       public types, state and actions
 ```
 
 ## State
