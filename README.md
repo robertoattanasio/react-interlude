@@ -38,10 +38,6 @@ import { Interlude } from "react-interlude";
 
 Upgrading from 1.x: see the migration table in [CHANGELOG.md](./CHANGELOG.md).
 
-## Scripts
-
-For the available project scripts and what they do, see [docs/scripts.md](./docs/scripts.md).
-
 ## License
 
 [MIT](./LICENSE)
