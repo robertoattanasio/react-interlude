@@ -1,5 +1,10 @@
 # react-interlude
 
+## 2.0.3
+### Patch Changes
+
+- ac9297c: Shared tooling: the scripts, the Prettier and ESLint configs and the release workflow now come from `@robertoattanasio/tools`.
+
 ## 2.0.2
 ### Patch Changes
 
