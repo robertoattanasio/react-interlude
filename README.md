@@ -38,6 +38,10 @@ import { Interlude } from "react-interlude";
 
 Upgrading from 1.x: see the migration table in [CHANGELOG.md](./CHANGELOG.md).
 
+## Contributing
+
+See the [contributing guide](https://github.com/robertoattanasio/.github/blob/master/CONTRIBUTING.md): how to report a bug, write an issue and submit a pull request.
+
 ## License
 
 [MIT](./LICENSE)
