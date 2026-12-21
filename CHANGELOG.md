@@ -1,5 +1,10 @@
 # react-interlude
 
+## 2.0.4
+### Patch Changes
+
+- a4e2d7e: Docs: the rules for agents move to `AGENTS.md`, and the README links the contributing guide.
+
 ## 2.0.3
 ### Patch Changes
 
